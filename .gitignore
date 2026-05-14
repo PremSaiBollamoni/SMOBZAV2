@@ -43,3 +43,36 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# APK and build outputs
+*.apk
+*.aab
+build/
+*.war
+*.jar
+
+# Windows release build
+windows_release/
+windows_release.zip
+
+# Backend build artifacts
+backend/target/
+backend/.mvn/
+backend/*.war
+backend/smo_backup_*.sql
+
+# IDE and editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.backup
+setup_credentials.txt
